@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\EventBus",
+    "\\Events",
+    "\\Handlers",
+    "\\Models",
+    "\\Services"
+  ],
+  "SelectedNode": "\\Controllers\\PayrollController.cs",
+  "PreviewInSolutionExplorer": false
+}
